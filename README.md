@@ -6,5 +6,11 @@
 Create a **profile picture** with a **notification badge** using Jetpack Compose.
 Requirements:
 1. Use **Box** to overlay the badge on top of the profile picture.  
-2. Align the badge to the **bottom-end corner** using `Modifier.align(Alignment.BottomEnd)`.  
-3. Add a **toggle button** to show/hide the badge.  
+2. Align the badge to the **bottom-end corner** using `Modifier.align(Alignment.BottomEnd)`. 
+3. Add a **toggle button** to show/hide the badge.
+
+## How it works
+Box stacks children: first the Image (avatar), then the badge on top.
+Badge is a small circle Box with CircleShape + background(Color.Red) and a number Text.
+Position badge via .align(Alignment.BottomEnd) inside the Box.
+A var showBadge by remember { mutableStateOf(true) } toggles visibility with a Button.
