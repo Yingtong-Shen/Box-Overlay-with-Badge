@@ -10,7 +10,7 @@ Requirements:
 3. Add a **toggle button** to show/hide the badge.
 
 ## How it works
-Box stacks children: first the Image (avatar), then the badge on top.
-Badge is a small circle Box with CircleShape + background(Color.Red) and a number Text.
-Position badge via .align(Alignment.BottomEnd) inside the Box.
-A var showBadge by remember { mutableStateOf(true) } toggles visibility with a Button.
+1. Box stacks children: first the Image (avatar), then the badge on top.
+2. Badge is a small circle Box with CircleShape + background(Color.Red) and a number Text.
+3. Position badge via .align(Alignment.BottomEnd) inside the Box.
+4. A var showBadge by remember { mutableStateOf(true) } toggles visibility with a Button.
